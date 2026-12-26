@@ -1,0 +1,13 @@
+id,from,subject,category,urgent,review_level,draft_reply,note,approved_by
+12,paul.schmidt@example.com,Schaden Wasserrohrbruch,damage_report,yes,close review,"Thank you for your message. We are sorry to hear about the damage. To open your claim, please tell us: (1) your policy number, (2) when and where it happened, (3) if there are photos available.",,
+6,peter.fox@example.com,URGENT: system down,technical_issue,yes,close review,Thank you for your message. We are sorry for the trouble. A colleague from technical support is looking into it now and will contact you as soon as possible.,,
+7,sara.ali@example.com,Adressänderung,address_change,no,quick check,Thank you for letting us know. We will update your address and send you a confirmation.,,
+1,anna.klein@example.com,Rechnung doppelt abgebucht,billing,no,close review,"Thank you for your message. We are checking the invoice you mention and will come back to you shortly. Could you send us the invoice number and the date of the payment, if not already included?",,
+10,omar.hassan@example.com,Invoice question,billing,no,close review,"Thank you for your message. We are checking the invoice you mention and will come back to you shortly. Could you send us the invoice number and the date of the payment, if not already included?",,
+9,eva.braun@example.com,Beschwerde,complaint,no,close review,"Thank you for your message, and we are sorry for the inconvenience. A colleague will contact you personally as soon as possible.",,
+4,jan.novak@example.com,Cancel my contract,contract,no,close review,Thank you for your message. We have noted your request about your contract. A colleague will confirm the details with you.,,
+5,lisa.meyer@example.com,Frage zu meinem Vertrag,contract,no,close review,Thank you for your message. We have noted your request about your contract. A colleague will confirm the details with you.,,
+3,maria.rossi@example.com,Schaden an meinem Auto,damage_report,no,close review,"Thank you for your message. We are sorry to hear about the damage. To open your claim, please tell us: (1) your policy number, (2) when and where it happened, (3) if there are photos available.",,
+2,tom.baker@example.com,Where is my order?,order_status,no,quick check,Thank you for your message. We are checking the status of your order and will send you the current tracking information.,,
+8,mark.lee@example.com,Thank you,thanks,no,quick check,Thank you for your kind words. We are happy we could help.,,
+11,nina.wolf@example.com,Hallo,unknown,no,close review,,No category found. A person should read this and reply.,

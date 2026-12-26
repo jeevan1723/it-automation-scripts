@@ -13,6 +13,7 @@ Built from real-world experience as a Cloud & Infrastructure Support Engineer.
 | `ping_check.py` | Checks if a list of hosts/IPs are reachable |
 | `log_cleaner.py` | Deletes log files older than N days |
 | `csv_report.py` | Converts any CSV file into a clean HTML report |
+| `inbox-triage/` | Sorts customer inquiries, marks urgent ones and prepares draft replies for a person to approve (sample project, fictitious data) |
 
 ---
 
